@@ -1,0 +1,16 @@
+
+nav{
+    font-size: xx-large;
+    padding: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    background-color: rgb(248, 248, 248);
+    width:230px;
+}
+.about{
+    background-color: rgb(248, 248, 248);
+    width: 250px;
+    background-size: auto;
+    border-width: 2px;
+    color: rgb(0, 0, 0);
+}
